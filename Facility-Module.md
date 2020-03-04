@@ -2,7 +2,7 @@ Facility Module
 - Registers and manages a new facility on the platform
 - **facility** =any organization
 - **Facility** have name and address, city, state, ward,  senatorial zone, country, GPS location
-- **Facility** have registered numbers (CAC )
+- **Facility** have registered numbers (CAC ) or IDs [can be multiple: {source-organization: id-name : id]
 - **Facility**  can be characterized  based on industry (Healthcare //non healthcare), type( Hospital, HMO, Pharmacy, Diagnostic lab, Imaging center, etc), ownership (private, govt owned, faith based organization, Non Profit, etc), 
 - **facility** can be standalone or a branch of a HQ, or a HQ itself
 - **Facility** can belong to multiple networks as a node or the host
