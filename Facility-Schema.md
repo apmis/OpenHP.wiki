@@ -1,5 +1,4 @@
 Old Schema , needs to be revised
-Old Model (To be edited):
  Old Model (To be edited):
 *  const facilities = new Schema({
 *     name: {type: String, required: true},
