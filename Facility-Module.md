@@ -11,9 +11,9 @@ Facility Module
 - **Facility** have **employees** (**persons** that work) that belong to units in departments and work in various locations (workspace) 
 - **Employees** may have schedules and roasters (implement later)
 - **Employees** have Designation, profession, and status (active/inactive)
+- **Employees** (or rather **persons**) have login credentials (Username/Password, 2FA)
 - A **facility** subscribes to a list of **modules** to enable it carry out its operation
  e.g Hospital requires registration module, appointment module, clinic management module etc
 - **Modules**  have tasks (Accessbilities)  which can be combined to **roles** and assigned to **Employees**.
 
-[Bold text]= Entities
-
+[Bold text]= Entities that require CRUDLS [Create, Read, Update, Delete(soft), List, Search]
